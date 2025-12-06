@@ -1,0 +1,15 @@
+INFO - 13:07:12: Starting the server
+INFO - 13:07:12: Starting server
+INFO - 13:07:12: Binding server to port 8000
+INFO - 13:07:12: Server listening on localhost:8000
+INFO - 13:07:20: Connection at ('127.0.0.1', 48176)
+INFO - 13:07:43: Data: {"function": "compound interest", "params": [10000.0, 3.875, 12.0, 7.5], "request_id": "21d9ff2d-ca8f-42a0-9199-e29c48def89a"}
+INFO - 13:07:43: Serving request: 21d9ff2d-ca8f-42a0-9199-e29c48def89a for a compound interest calculation
+INFO - 13:07:43: Response generated: 4c45a898-f2a6-4ac2-bd69-b2abd61f073e, {'result': 13366.370154434335, 'response_id': '4c45a898-f2a6-4ac2-bd69-b2abd61f073e'}
+INFO - 13:07:57: Data: {"function": "simple interest", "params": [10000.0, 10.0, 2.0], "request_id": "160945f9-a2b3-48ae-93f8-c76e0621536b"}
+INFO - 13:07:57: Serving request: 160945f9-a2b3-48ae-93f8-c76e0621536b for a simple interest calculation
+INFO - 13:07:57: Response generated: c0268a6d-505e-48a3-94f8-67c46bee745f, {'result': 2000.0, 'response_id': 'c0268a6d-505e-48a3-94f8-67c46bee745f'}
+INFO - 13:07:59: Removing <socket.socket fd=9, family=2, type=1, proto=0, laddr=('127.0.0.1', 8000), raddr=('127.0.0.1', 48176)>
+INFO - 13:08:03: Stopping the server
+INFO - 13:08:03: Server stopped
+INFO - 13:08:03: Application finished

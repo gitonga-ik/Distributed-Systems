@@ -1,0 +1,10 @@
+INFO - 10:36:07: Starting the server
+INFO - 10:36:07: Binding server to port 8000
+INFO - 10:36:07: Server listening on localhost:8000
+INFO - 10:36:17: Connection at ('127.0.0.1', 44632)
+INFO - 10:36:22: Data: b'output 1'
+INFO - 10:36:25: Data: b'output 2'
+INFO - 10:36:29: Removing <socket.socket fd=9, family=2, type=1, proto=0, laddr=('127.0.0.1', 8000), raddr=('127.0.0.1', 44632)>
+INFO - 10:36:35: Stopping the server
+INFO - 10:36:35: Server stopped
+INFO - 10:36:35: Application finished
